@@ -1,13 +1,13 @@
 {
- "syncedAt": "2026-12-21T04:00:38.051Z",
+ "syncedAt": "2026-12-21T14:17:11.948Z",
  "request": "mvyt2z2u",
- "added": 0,
- "updated": 22,
+ "added": 1,
+ "updated": 21,
  "channels": {
   "ts.superlight": {
    "name": "TS SUPERLIGHT 🇻🇳",
-   "followers": 928,
-   "likes": 18700,
+   "followers": 929,
+   "likes": 18800,
    "avatar": "assets/img/avatar-ts.superlight.jpg"
   },
   "_superlightshop_": {
@@ -19,57 +19,63 @@
  },
  "videos": [
   {
+   "id": "7721707745816153396",
+   "cap": "Audi A8pro trước sau AB2026 🔥",
+   "views": 1505,
+   "ch": "_superlightshop_"
+  },
+  {
    "id": "7720973769736539412",
    "cap": "Audi A7pro v3 cho AB2026 🔥",
-   "views": 10200,
+   "views": 12200,
    "ch": "_superlightshop_"
   },
   {
    "id": "7720586809972985109",
    "cap": "Lên đèn Audi a7pro v3 trước sau cho Vario 🥰📸",
-   "views": 4454,
+   "views": 4885,
    "ch": "_superlightshop_"
   },
   {
    "id": "7720231736168205569",
    "cap": "Lên Audi trước sau dành cho Vario 🥰",
-   "views": 2774,
+   "views": 2920,
    "ch": "_superlightshop_"
   },
   {
    "id": "7719860765355691284",
    "cap": "Combo Audi A7 trước sau dành cho Vario 🔥",
-   "views": 3404,
+   "views": 3507,
    "ch": "_superlightshop_"
   },
   {
    "id": "7719488798832299265",
    "cap": "Xe điện Datbike Quantums1 lên bi cầu cải thiện ánh sáng đi đêm 😍",
-   "views": 925,
+   "views": 962,
    "ch": "_superlightshop_"
   },
   {
    "id": "7719110279157599494",
    "cap": "Combo Audi trước sau + bicau dành cho Vario 👏🏻 😍",
-   "views": 7141,
+   "views": 7363,
    "ch": "_superlightshop_"
   },
   {
    "id": "7718389233190210868",
    "cap": "AB2026 lên Audi chỉnh app 😍",
-   "views": 3875,
+   "views": 3946,
    "ch": "_superlightshop_"
   },
   {
    "id": "7718000224957910293",
    "cap": "Full Combo Ab 2026 quá nét 🥰",
-   "views": 3345,
+   "views": 3392,
    "ch": "_superlightshop_"
   },
   {
    "id": "7717252090254347541",
    "cap": "Audi A7 lên vario 🥰",
-   "views": 3264,
+   "views": 3303,
    "ch": "_superlightshop_"
   },
   {
@@ -141,7 +147,7 @@
   {
    "id": "7712063236878781704",
    "cap": "Lên đèn đón tết thôi nào 🥰 AB2026 lên full combo Audi A7 + Bicau + bảng led 😍",
-   "views": 9778,
+   "views": 9952,
    "ch": "ts.superlight"
   },
   {
@@ -219,7 +225,7 @@
   {
    "id": "7705758321097051410",
    "cap": "Lên đèn AB2026 🥰",
-   "views": 680,
+   "views": 688,
    "ch": "ts.superlight"
   },
   {
@@ -231,7 +237,7 @@
   {
    "id": "7705350858128624903",
    "cap": "Nguyên cụm hậu AB2020-2026 1₫8 🥰. Liên hệ shop chốt liền tay ☎️☎️",
-   "views": 3311,
+   "views": 3318,
    "ch": "ts.superlight"
   },
   {
@@ -273,13 +279,13 @@
   {
    "id": "7701281026391280904",
    "cap": "Audi A7pro v3 AB2026 🥰",
-   "views": 29800,
+   "views": 30000,
    "ch": "ts.superlight"
   },
   {
    "id": "7700953249678970119",
    "cap": "Full combo Audi + bicau AB2020-2025 bao nhiêu nhỉ🤔?",
-   "views": 2063,
+   "views": 2071,
    "ch": "ts.superlight"
   },
   {
@@ -297,7 +303,7 @@
   {
    "id": "7700495481079713042",
    "cap": "Combo Audi trước sau A7prov3 2₫5🙋🏻. Chốt ngay deal hời thôi nào ☎️",
-   "views": 61200,
+   "views": 61500,
    "ch": "ts.superlight"
   },
   {
@@ -351,19 +357,19 @@
   {
    "id": "7688304356801662226",
    "cap": "Audi A8pro Ngôi Sao Vario 🤍🙋🏻",
-   "views": 5344,
+   "views": 5361,
    "ch": "ts.superlight"
   },
   {
    "id": "7681273723789495560",
    "cap": "NVX lên 1 cặp CB150pro + Audi A8pro 🔥🥰",
-   "views": 1105,
+   "views": 1108,
    "ch": "ts.superlight"
   },
   {
    "id": "7676341375083793682",
    "cap": "Kenzo s600prov3 + mắt xoay sharigan Ab 2026 🥰",
-   "views": 1573,
+   "views": 1576,
    "ch": "ts.superlight"
   },
   {
@@ -399,13 +405,13 @@
   {
    "id": "7482386436822519048",
    "cap": "Combo Audi A7 + 1 bicau S600pro V2 lên cho Vario 🔥",
-   "views": 60100,
+   "views": 60200,
    "ch": "ts.superlight"
   },
   {
    "id": "7477175155995757831",
    "cap": "Lên Full combo Audi trước sau + Zhipat dành cho ae vision 2017-2019 🔥",
-   "views": 123900,
+   "views": 124000,
    "ch": "ts.superlight"
   }
  ]
