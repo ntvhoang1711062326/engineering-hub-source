@@ -1,8 +1,8 @@
 {
- "syncedAt": "2026-12-26T04:39:46.115Z",
+ "syncedAt": "2026-12-26T12:28:02.641Z",
  "request": "mvyt2z2u",
- "added": 0,
- "updated": 22,
+ "added": 2,
+ "updated": 20,
  "channels": {
   "ts.superlight": {
    "name": "TS SUPERLIGHT 🇻🇳",
@@ -19,57 +19,69 @@
  },
  "videos": [
   {
+   "id": "7723577616225062150",
+   "cap": "Audi Hậu AB2019 🥰",
+   "views": 41,
+   "ch": "ts.superlight"
+  },
+  {
+   "id": "7723557363726306612",
+   "cap": "Lên Audi A7pro v3 cho AB2026 đón tết 😍",
+   "views": 1472,
+   "ch": "_superlightshop_"
+  },
+  {
    "id": "7723207433610415381",
    "cap": "Audi a7pro v3 lên Ab2020-2025 😍",
-   "views": 2048,
+   "views": 3066,
    "ch": "_superlightshop_"
   },
   {
    "id": "7722835865457806644",
    "cap": "Hậu audi bảng led cho scoopy 2025-2026 😍",
-   "views": 755,
+   "views": 827,
    "ch": "_superlightshop_"
   },
   {
    "id": "7722462385436511509",
    "cap": "Lên đèn đón tết thôi 🥰",
-   "views": 3181,
+   "views": 3380,
    "ch": "_superlightshop_"
   },
   {
    "id": "7722092183825812737",
    "cap": "AudiA7 Star cho Vario",
-   "views": 1669,
+   "views": 1705,
    "ch": "_superlightshop_"
   },
   {
    "id": "7721707745816153396",
    "cap": "Audi A8pro trước sau AB2026 🔥",
-   "views": 4759,
+   "views": 4937,
    "ch": "_superlightshop_"
   },
   {
    "id": "7720973769736539412",
    "cap": "Audi A7pro v3 cho AB2026 🔥",
-   "views": 17600,
+   "views": 18100,
    "ch": "_superlightshop_"
   },
   {
    "id": "7720586809972985109",
    "cap": "Lên đèn Audi a7pro v3 trước sau cho Vario 🥰📸",
-   "views": 9242,
+   "views": 9656,
    "ch": "_superlightshop_"
   },
   {
    "id": "7720231736168205569",
    "cap": "Lên Audi trước sau dành cho Vario 🥰",
-   "views": 4093,
+   "views": 4141,
    "ch": "_superlightshop_"
   },
   {
    "id": "7719860765355691284",
    "cap": "Combo Audi A7 trước sau dành cho Vario 🔥",
-   "views": 4266,
+   "views": 4320,
    "ch": "_superlightshop_"
   },
   {
@@ -171,7 +183,7 @@
   {
    "id": "7712063236878781704",
    "cap": "Lên đèn đón tết thôi nào 🥰 AB2026 lên full combo Audi A7 + Bicau + bảng led 😍",
-   "views": 10800,
+   "views": 10900,
    "ch": "ts.superlight"
   },
   {
@@ -249,7 +261,7 @@
   {
    "id": "7705758321097051410",
    "cap": "Lên đèn AB2026 🥰",
-   "views": 707,
+   "views": 710,
    "ch": "ts.superlight"
   },
   {
@@ -261,7 +273,7 @@
   {
    "id": "7705350858128624903",
    "cap": "Nguyên cụm hậu AB2020-2026 1₫8 🥰. Liên hệ shop chốt liền tay ☎️☎️",
-   "views": 3340,
+   "views": 3345,
    "ch": "ts.superlight"
   },
   {
@@ -303,13 +315,13 @@
   {
    "id": "7701281026391280904",
    "cap": "Audi A7pro v3 AB2026 🥰",
-   "views": 31100,
+   "views": 31200,
    "ch": "ts.superlight"
   },
   {
    "id": "7700953249678970119",
    "cap": "Full combo Audi + bicau AB2020-2025 bao nhiêu nhỉ🤔?",
-   "views": 2092,
+   "views": 2094,
    "ch": "ts.superlight"
   },
   {
@@ -381,13 +393,13 @@
   {
    "id": "7688304356801662226",
    "cap": "Audi A8pro Ngôi Sao Vario 🤍🙋🏻",
-   "views": 5403,
+   "views": 5408,
    "ch": "ts.superlight"
   },
   {
    "id": "7681273723789495560",
    "cap": "NVX lên 1 cặp CB150pro + Audi A8pro 🔥🥰",
-   "views": 1122,
+   "views": 1124,
    "ch": "ts.superlight"
   },
   {
